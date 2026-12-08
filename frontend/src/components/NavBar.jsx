@@ -26,7 +26,7 @@ export default function NavBar() {
           {open ? <X size={22} /> : <Menu size={22} />}
         </button>
         <nav className={`nav-links ${open ? 'open' : ''}`}>
-          <NavLink to="/my-appointments" onClick={close}><LayoutDashboard size={16} /> Dashboard</NavLink>
+          <NavLink to="/my-appointments" className={() => ''} onClick={close}><LayoutDashboard size={16} /> Dashboard</NavLink>
           <NavLink to="/book" onClick={close}><CalendarPlus size={16} /> Book Appointment</NavLink>
           <NavLink to="/my-appointments" end onClick={close}><ClipboardList size={16} /> My Appointments</NavLink>
           {role === 'doctor' && <NavLink to="/doctor" onClick={close}><Stethoscope size={16} /> Doctor Panel</NavLink>}
