@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # MediSlot – Clinic Appointment Booking System
 
 ITUE301 Open-Book Practical Examination (Set B). Student: **[Krisha Vegad] · Roll No: [D25DCE162] · Batch: [c1-c]**
@@ -139,3 +140,6 @@ With three instances, each `node-cache` is separate, so one instance may serve s
 
 ## 21. GitHub submission
 See COMMIT_STEPS.md. Repository must be public and named exactly `itue301-exam-[ROLL_NUMBER]-[BATCH]` (e.g. `itue301-exam-24it045-A`).
+=======
+# itue301-exam-D25DCE162-C1
+>>>>>>> 966415f100d6e418a1ed9f1db767ee4cf49d80ba
