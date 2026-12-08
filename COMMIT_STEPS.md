@@ -1,15 +1,19 @@
 # Commit & GitHub steps
 
-The `.git` folder in this ZIP already contains these 9 commits (the last one is added when you commit the docs):
+The `.git` folder in this ZIP already contains these commits (run `git log --oneline` to see them):
 1. chore: initial project structure and setup
-2. feat(frontend): implement React UI, auth context and shared components
-3. feat(frontend): implement routing, protected routes and booking/appointments/doctor pages
-4. feat(backend): implement Express API, JWT auth and middleware
-5. feat(backend): add Mongoose models, validations, indexes and seed script
-6. feat(backend): implement appointment booking, conflict detection, cancel and status flow
-7. feat(backend): add node-cache for doctors and EventEmitter reminder processing
-8. perf(frontend): lazy-load DoctorPanel with React.lazy and Suspense
-9. fix(frontend) navbar fix, then docs: add README and final documentation
+2. feat(frontend): React UI, auth context and shared components
+3. feat(frontend): routing, protected routes and pages
+4. feat(backend): Express API, JWT auth and middleware
+5. feat(backend): Mongoose models, validations, indexes, seed script
+6. feat(backend): appointment booking, conflict detection, cancel, status flow
+7. feat(backend): node-cache for doctors + EventEmitter reminder
+8. perf(frontend): lazy-load DoctorPanel (React.lazy + Suspense)
+9. fix(frontend): navbar fixes
+10. docs: README, run guide, commit steps, task map
+11. chore: add package-lock files
+
+Note: commits are grouped by feature area. Files were finished together, so an early commit alone may not run; the final state does.
 
 ## A. Put your name on the commits (they use a placeholder author)
 ```bash

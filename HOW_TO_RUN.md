@@ -39,7 +39,7 @@ npm run build           # now you see dist/assets/DoctorPanel-XXXX.js as a separ
 Windows tip: `npm run build > build.txt` then open build.txt. Screenshot #4 = this output.
 
 ## 7. DevTools Slow 3G evidence (Screenshot #5)
-1. `npm run build && npm run preview` → http://localhost:4173 (add this origin is already allowed by CORS).
+1. `npm run build && npm run preview` → http://localhost:4173.
 2. Log in as the **doctor** user. Open DevTools → Network tab → throttling dropdown → **Slow 3G**; tick "Disable cache"; clear the log.
 3. Click **Doctor Panel** in the navbar (or go to /doctor after login). The `DoctorPanel-*.js` request appears in the list and "Loading doctor tools…" shows briefly. Screenshot the Network tab.
 
