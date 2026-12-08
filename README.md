@@ -1,6 +1,6 @@
 # MediSlot – Clinic Appointment Booking System
 
-ITUE301 Open-Book Practical Examination (Set B). Student: **[NAME] · Roll No: [ROLL_NUMBER] · Batch: [BATCH]**
+ITUE301 Open-Book Practical Examination (Set B). Student: **[Krisha Vegad] · Roll No: [D25DCE162] · Batch: [c1-c]**
 
 ## 1. Project overview
 MediSlot lets patients book clinic appointments (in-person or video) with doctors, track and cancel them, while doctors manage appointment progress. MERN stack: React (Vite) + Express + MongoDB (Mongoose).
